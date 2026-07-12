@@ -3,9 +3,17 @@
 <!--
 **paramesh-laleppagari-07/paramesh-laleppagari-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
 
-
 # 💫 About Me:
-# Hi 👋, I'm Laleppagari Paramesh<br><br>### 🚀 Aspiring Python Full Stack Developer<br><br>* 🔭 **Currently working on:** Python Full Stack Development Projects<br>* 🌱 **Currently learning:** Django REST Framework, React.js, PostgreSQL & AWS<br>* 👯 **Looking to collaborate on:** Python, Django & React.js Open Source Projects<br>* 🤝 **Looking for help with:** Cloud Deployment & Backend Architecture<br>* 💼 **Looking for:** Python Full Stack Developer | Python Developer | Software Engineer Roles<br>* 💬 **Ask me about:** Python, Django, React.js, REST APIs, SQL & Git<br>* 📫 **Reach me at:**  paramesh.itcareers@gmail.com<br>* 💼 **LinkedIn: https://www.linkedin.com/in/paramesh-laleppagari<br>* ⚡ **Fun fact:** I enjoy building real-world projects and continuously learning new technologies.<br>
+## Hi 👋, I'm Laleppagari Paramesh<br><br> ##
+**🚀 Aspiring Python Full Stack Developer<br><br>**
+🔭 **Currently working on:** Python Full Stack Development Projects<br>* 
+🌱 **Currently learning:** Django REST Framework, React.js, PostgreSQL & AWS<br>* 
+👯 **Looking to collaborate on:** Python, Django & React.js Open Source Projects<br>* 
+🤝 **Looking for help with:** Cloud Deployment & Backend Architecture<br>* 
+💼 **Looking for:** Python Full Stack Developer | Python Developer | Software Engineer Roles<br>* 
+💬 **Ask me about:** Python, Django, React.js, REST APIs, SQL & Git<br>* 
+📫 **Reach me at:**  paramesh.itcareers@gmail.com<br>* 💼 **LinkedIn: https://www.linkedin.com/in/paramesh-laleppagari<br>* 
+⚡ **Fun fact:** I enjoy building real-world projects and continuously learning new technologies.<br>
 
 
 ## 🌐 Socials:
